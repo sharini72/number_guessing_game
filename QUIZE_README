@@ -1,0 +1,118 @@
+# 🌷 Smart Minds Quiz – Python Quiz Application
+
+## ✨ About the Project
+
+Smart Minds Quiz is a simple and interactive quiz application developed using Python. It allows users to test their knowledge through multiple-choice questions covering general knowledge and computer fundamentals.
+
+The application displays questions in random order, provides instant feedback, calculates the final score, and saves the highest score for future attempts.
+
+## 🌸 Key Features
+
+- 📝 Multiple-choice questions with four options.
+- 🔀 Randomized question order.
+- ✅ Instant answer verification.
+- 💡 Displays the correct answer for incorrect responses.
+- 📊 Calculates final score and percentage.
+- 🏆 Automatically saves the highest score.
+- 🔁 Allows users to play again.
+
+## 🛠️ Technologies Used
+
+- Python
+- JSON
+- Random Module
+- File Handling
+
+## 📁 Project Structure
+
+```text
+Smart-Minds-Quiz/
+│
+├── quiz.py
+├── questions.json
+├── highscore.txt
+└── README.md
+```
+
+## 🚀 How to Run
+
+**1. Clone the repository**
+
+```bash
+git clone <your-repository-link>
+```
+
+**2. Open the project folder**
+
+```bash
+cd Smart-Minds-Quiz
+```
+
+**3. Run the Python application**
+
+```bash
+python quiz.py
+```
+
+## 🎮 Sample Output
+
+```text
+================================
+        SMART MINDS QUIZ
+================================
+
+Welcome to the Quiz Application!
+
+Previous High Score: 7/10
+
+Question 1:
+Which country is famous for the Eiffel Tower?
+
+1. Italy
+2. France
+3. Japan
+4. Germany
+
+Enter your answer: 2
+
+Correct! Well Done!
+
+================================
+           QUIZ RESULT
+================================
+
+Total Questions : 10
+Your Score      : 8/10
+Percentage      : 80%
+
+Excellent Work! Keep Learning!
+
+New High Score Saved!
+```
+
+## 📚 Concepts Practiced
+
+- Functions and loops
+- Lists and dictionaries
+- Conditional statements
+- JSON data handling
+- Random question selection
+- File reading and writing
+- Input validation
+
+## 🌱 Future Enhancements
+
+- Different difficulty levels.
+- Subject-based quiz categories.
+- Timer-based questions.
+- Graphical user interface (GUI).
+
+## 💗 Project Objective
+
+To create an engaging quiz application while developing practical Python programming skills and understanding basic data management concepts.
+
+---
+
+**Developed with Python ♡**
+
+*Learn Something New. Grow Every Day.* ✨
