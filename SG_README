@@ -1,0 +1,77 @@
+# 🐍 Snake Game
+
+A classic Snake Game developed using **Python and Turtle Graphics**. Control the snake, collect food, grow longer, and try to achieve the highest score!
+
+## ✨ Features
+
+- Smooth snake movement using arrow keys.
+- Food generation at random positions.
+- Snake grows whenever it eats food.
+- Score and high-score tracking.
+- Wall collision detection.
+- Self-collision detection.
+- Game Over screen.
+- Restart option to play again.
+
+## 🛠️ Technologies Used
+
+- Python 3
+- Turtle Graphics
+- Random Module
+
+## 🎮 Game Controls
+
+| Key | Action |
+|---|---|
+| ⬆️ Up Arrow | Move Up |
+| ⬇️ Down Arrow | Move Down |
+| ⬅️ Left Arrow | Move Left |
+| ➡️ Right Arrow | Move Right |
+| R | Restart Game |
+
+## 🚀 How to Run
+
+1. Clone this repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_LINK
+   ```
+
+2. Open the project folder.
+
+3. Run the Python file:
+
+   ```bash
+   python snake_game.py
+   ```
+
+4. Enjoy playing!
+
+## 📁 Project Structure
+
+```text
+Snake-Game/
+│
+├── snake_game.py
+└── README.md
+```
+
+## 📌 Game Rules
+
+- Guide the snake using the arrow keys.
+- Collect food to increase your score.
+- Each food item makes the snake grow.
+- Avoid hitting the walls or your own body.
+- Press R to restart after Game Over.
+
+## 🎯 Project Objective
+
+The objective of this project is to practice Python programming concepts such as functions, loops, conditional statements, lists, keyboard events, and random number generation through a simple interactive game.
+
+## 👩‍💻 Author
+
+Created as a Python game development project.
+
+---
+
+*Built with Python, creativity, and a little love for games! 💚*
